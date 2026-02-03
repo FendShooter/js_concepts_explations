@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Dom Manipulation</title>
+    <script src="dom_manip.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading_h1" data-live="on">Heading message here</h1>
+      <p class="info">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam,
+        perferendis. Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        Veniam, perferendis.
+      </p>
+      <p class="info">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam,
+        perferendis. Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+        Veniam, perferendis.
+      </p>
+      <div class="info">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Veniam,
+        perferendis.
+      </div>
+      <button onclick="highlight()">Highlight Me</button>
+      <button class="btn">Body remove</button>
+    </div>
+    <h2 class="heading_h2" id="btn">Heading to be removed</h2>
+    <ul class="lists">
+      <li>Home</li>
+      <li>About</li>
+      <li>Downloads</li>
+      <li>Contact</li>
+      <li>Login</li>
+    </ul>
+
+    <main class="main">
+      <h1 id="something-id">SOmething</h1>
+      <h1 id="something-id-2" style="color: red; background-color: aqua">
+        SOmething More
+      </h1>
+      <h1 id="something-id-3">SOmething Even More</h1>
+    </main>
+  </body>
+</html>

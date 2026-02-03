@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+    <style>
+      section {
+        margin-block: 3rem;
+      }
+      aside {
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        margin-block: 1rem;
+        border-radius: 15px;
+      }
+
+      .answer {
+        display: none;
+      }
+      .show {
+        display: block;
+      }
+    </style>
+    <script src="event.js" defer></script>
+  </head>
+  <body>
+    <section>
+      <button id="counter">Counter</button>
+    </section>
+
+    <section class="bottom">
+      <hr />
+      <div class="form-group">
+        <input
+          type="text"
+          name="search"
+          id="search-id"
+          placeholder="type text"
+        />
+      </div>
+    </section>
+    <hr />
+
+    <section>
+      <ul id="listItem">
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C</li>
+      </ul>
+    </section>
+    <section class="section">
+      <aside>
+        <h3>What is Dom in js</h3>
+        <p class="answer show 1">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore,
+          dicta!
+        </p>
+      </aside>
+      <aside>
+        <h3>Question 2</h3>
+        <p class="answer 2">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore,
+          dicta!
+        </p>
+      </aside>
+      <aside>
+        <h3>Question 3</h3>
+        <p class="answer 3">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore,
+          dicta!
+        </p>
+      </aside>
+    </section>
+    <section>
+      <template id="template-id">
+        <div class="card">
+          <div class="card_title"></div>
+          <div class="card_desc"></div>
+        </div>
+      </template>
+    </section>
+  </body>
+</html>
