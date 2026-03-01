@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Country app</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="styles.css" /> -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="mx-auto p-4">
+        <div class="text-center">
+          <h1 class="text-3xl font-bold my-4">Country Explorer</h1>
+        </div>
+        <div class="mt-4 flex flex-col sm:flex-row gap-2 justify-center">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter your country name"
+            class="border h-12 p-2 rounded w-full sm:w-[50%]"
+          />
+          <button
+            id="searchBtn"
+            class="bg-blue-500 text-white px-4 py-2 rounded"
+          >
+            Search
+          </button>
+        </div>
+      </div>
+      <div id="loader" class="hidden mt-4 text-center">Loading...</div>
+      <div id="error" class="hidden mt-4 text-red-500 text-center"></div>
+      <div id="countryDetails" class="mt-4 space-y-4"></div>
+      <div id="map" class="mt-4 h-64 space-y-4"></div>
+    </div>
+  </body>
+</html>
